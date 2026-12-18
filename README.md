@@ -2,11 +2,12 @@
 <h1 align="center">👋 Hi, I'm Mohammad</h1>
 
 <p align="center">
-  <b>Backend Developer | Software Engineer</b>
+  <b>Backend Developer | Software Engineer | Dentist Student</b>
 </p>
 
 <p align="center">
-  🌱 3+ years of experience as a Backend Developer at Ofogh Company
+  🌱 5+ years of experience as a Backend Developer 
+  🎒 Now I'm Dentist Student 
   <br/>
   🤔 Always exploring new technologies and building interesting things
 </p>
