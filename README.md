@@ -7,6 +7,7 @@
 
 <p align="center">
   🌱 5+ years of experience as a Backend Developer 
+  <br/>
   🎒 Now I'm Dentist Student 
   <br/>
   🤔 Always exploring new technologies and building interesting things
